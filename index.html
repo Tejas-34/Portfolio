@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tejas Patare | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <nav class="nav-links">
+                <a href="index.html" class="active" style="color: var(--accent-color);">Home</a>
+                <a href="blog.html">Blog</a>
+                <a href="talks.html">Talks</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About</a>
+            </nav>
+            <div class="nav-actions">
+                <div class="theme-toggle" id="themeToggle" title="Toggle Theme">
+                    <i data-lucide="moon" class="theme-icon"></i>
+                </div>
+                <div class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i data-lucide="menu"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="profile-img-container">
+                    <img src="assets/profile.jpg" alt="Pratik Kale" class="profile-img">
+                </div>
+                <h1>
+                    Hi there <span class="wave">👋</span>, I am <strong>Tejas Patare</strong>, a Python Student & ML
+                    Enthusiast<br>
+                    IIT-Madras B.S'26 👨‍🎓
+                </h1>
+
+                <div class="social-links">
+                    <a href="https://github.com/Tejas-34" target="_blank" class="social-icon"><i
+                            data-lucide="github"></i></a>
+                    <a href="https://www.linkedin.com/in/tejas-patare" target="_blank" class="social-icon"><i
+                            data-lucide="linkedin"></i></a>
+                    <a href="https://x.com/Tejas44945293" target="_blank" class="social-icon"><i
+                            data-lucide="twitter"></i></a>
+                    <a href="https://www.instagram.com/tejas.patare_/" target="_blank" class="social-icon"><i
+                            data-lucide="instagram"></i></a>
+                    <a href="#" class="social-icon"><i data-lucide="file-text"></i></a>
+                    <a href="#" class="social-icon"><i data-lucide="code-2"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="blogs">
+            <div class="container">
+                <h2 class="section-title">Blogs</h2>
+
+                <article class="blog-item">
+                    <a href="#" class="blog-title">How to Manage Google Cloud Compute Engine with Python</a>
+                    <div class="blog-meta">9/7/2023 • 5 min read</div>
+                    <div class="blog-tags">
+                        <span>#python</span>
+                        <span>#gcp</span>
+                        <span>#cloud</span>
+                        <span>#virtual machine</span>
+                        <span>#automation</span>
+                    </div>
+                    <p class="blog-desc">Compute Engine is an IaaS offering by Google Cloud. It is a powerful platform
+                        that can be used to create and manage virtual machines. However, managing Compute Engine can be
+                        a complex task...</p>
+                </article>
+
+                <article class="blog-item">
+                    <a href="#" class="blog-title">Mastering DSA: The Power of Consistency</a>
+                    <div class="blog-meta">12/07/2025 • 5 min read</div>
+                    <div class="blog-tags"><span>#dsa</span><span>#coding</span></div>
+                    <p class="blog-desc">Strategies to maintain a coding streak and master algorithms effectively.</p>
+                </article>
+                <article class="blog-item">
+                    <a href="#" class="blog-title">Getting Started with Flask: A Beginner's Guide</a>
+                    <div class="blog-meta">12/05/2025 • 4 min read</div>
+                    <div class="blog-tags"><span>#python</span><span>#flask</span></div>
+                    <p class="blog-desc">Building your first web application with Python's lightweight framework.</p>
+                </article>
+                <article class="blog-item">
+                    <a href="#" class="blog-title">Demystifying Machine Learning Algorithms</a>
+                    <div class="blog-meta">12/01/2025 • 6 min read</div>
+                    <div class="blog-tags"><span>#ml</span><span>#ai</span></div>
+                    <p class="blog-desc">A look into essential algorithms like Regression, Decision Trees, and more.</p>
+                </article>
+
+                <div style="text-align: center; margin-top: 2rem;">
+                    <a href="blog.html" style="color: var(--accent-color); font-weight: 700;">Read More</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Tejas Patare. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
+```

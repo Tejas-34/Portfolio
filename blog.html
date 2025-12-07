@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Pratik Kale</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container nav-container">
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="blog.html" class="active" style="color: var(--accent-color);">Blog</a>
+                <a href="talks.html">Talks</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About</a>
+            </nav>
+            <div class="nav-actions">
+                <div class="theme-toggle" id="themeToggle"><i data-lucide="moon" class="theme-icon"></i></div>
+                <div class="mobile-menu-btn" id="mobileMenuBtn"><i data-lucide="menu"></i></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container" style="padding: 4rem 0;">
+            <h1 class="section-title">All Blogs</h1>
+            <!-- Reusing blog items for demo -->
+            <article class="blog-item">
+                <a href="#" class="blog-title">Mastering DSA: The Power of Consistency</a>
+                <div class="blog-meta">12/07/2025 • 5 min read</div>
+                <div class="blog-tags"><span>#dsa</span><span>#coding</span></div>
+                <p class="blog-desc">Strategies to maintain a coding streak and master algorithms effectively.</p>
+            </article>
+            <article class="blog-item">
+                <a href="#" class="blog-title">Getting Started with Flask: A Beginner's Guide</a>
+                <div class="blog-meta">12/05/2025 • 4 min read</div>
+                <div class="blog-tags"><span>#python</span><span>#flask</span></div>
+                <p class="blog-desc">Building your first web application with Python's lightweight framework.</p>
+            </article>
+            <article class="blog-item">
+                <a href="#" class="blog-title">Demystifying Machine Learning Algorithms</a>
+                <div class="blog-meta">12/01/2025 • 6 min read</div>
+                <div class="blog-tags"><span>#ml</span><span>#ai</span></div>
+                <p class="blog-desc">A look into essential algorithms like Regression, Decision Trees, and more.</p>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Pratik Kale. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>
